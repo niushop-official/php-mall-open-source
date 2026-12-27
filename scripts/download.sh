@@ -16,6 +16,7 @@ repos=(
   "likeshop|https://gitee.com/likeshop_gitee/likeshop.git|LikeShop 单商户开源版"
   "sparkshop|https://gitee.com/sparkshop/sparkshop.git|SparkShop 星火商城"
   "a3mall|https://gitee.com/xzncit/A3Mall.git|A3Mall"
+  "niushop|https://gitee.com/niushop-team/niushop.git|Niushop 开源商城 V6"
 )
 
 ok=0; skip=0; fail=0
