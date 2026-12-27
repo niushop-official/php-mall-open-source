@@ -14,7 +14,8 @@ $repos = @(
     @{ name = 'shopxo-uniapp';    url = 'https://gitee.com/zongzhige/shopxo-uniapp.git';      desc = 'ShopXO uniapp' },
     @{ name = 'likeshop';         url = 'https://gitee.com/likeshop_gitee/likeshop.git';      desc = 'LikeShop 单商户开源版' },
     @{ name = 'sparkshop';        url = 'https://gitee.com/sparkshop/sparkshop.git';          desc = 'SparkShop 星火商城' },
-    @{ name = 'a3mall';           url = 'https://gitee.com/xzncit/A3Mall.git';                desc = 'A3Mall' }
+    @{ name = 'a3mall';           url = 'https://gitee.com/xzncit/A3Mall.git';                desc = 'A3Mall' },
+    @{ name = 'niushop';          url = 'https://gitee.com/niushop-team/niushop.git';         desc = 'Niushop 开源商城 V6' }
 )
 
 $ok = 0
