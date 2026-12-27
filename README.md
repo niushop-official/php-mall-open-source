@@ -27,7 +27,8 @@ projects/
 ├── shopxo-uniapp/
 ├── likeshop/
 ├── sparkshop/
-└── a3mall/
+├── a3mall/
+└── niushop/
 ```
 
 > 微擎没有官方完整开源的商城仓库，未列入自动下载；见下文说明。
@@ -47,7 +48,7 @@ projects/
 
 合计约 **973 MB / 98,710 个文件**（含各仓库 `.git` 浅克隆数据）。
 
-## 横向对比（Star 数为 2026-11-12 查询，仅供趋势参考）
+## 横向对比（Star 数为 2026-11-12 查询，仅供趋势参考；Niushop V6 行为 2026-12-27 补录）
 
 | 项目 | 技术栈 | 开源协议（以仓库 LICENSE 为准） | 多端能力 | 适合场景 | 仓库 |
 | --- | --- | --- | --- | --- | --- |
@@ -58,6 +59,7 @@ projects/
 | SparkShop | PHP 8 + ThinkPHP 8 + uni-app + Element UI | Apache-2.0 | 小程序 / H5 / 公众号 / PC / APP | 同城零售、本地生活、简单多商户 | [sparkshop/sparkshop](https://gitee.com/sparkshop/sparkshop) |
 | 微擎 | PHP（非前后端分离） | 商业授权为主，非完整开源 | 公众号 / 小程序插件模块 | 维护老项目，不建议新项目 | [Gitee 组织](https://gitee.com/we7coreteam) / [官网](https://www.w7.cc) |
 | A3Mall | ThinkPHP 8 + VUE3 + Element Plus + uni-app | GPL-3.0（可商用，二次分发需遵循 GPL） | 公众号 / H5 / 小程序 / APP / PC / 收银台 | 简单 B2C 商城、老牌 TP 项目二开 | [xzncit/A3Mall](https://gitee.com/xzncit/A3Mall) |
+| Niushop V6 | ThinkPHP 8 + PHP 8 + MySQL 8 + Redis + Vite + Vue3 + Element Plus + uni-app | MIT | 微信小程序 / H5 / 公众号 / PC（uni-app 前端） | 插件化组合、多应用多插件扩展、私有化二开 | [niushop-team/niushop](https://gitee.com/niushop-team/niushop) |
 
 ## 项目详解
 
@@ -140,6 +142,17 @@ projects/
 - **缺点**：社区活跃度与教程数量一般
 - **二开提示**：适合作为中小型自营商城的起点，复杂营销需自行扩展
 
+### 8. Niushop 开源商城 V6（插件化组合，MIT 协议）
+
+- **仓库**：<https://gitee.com/niushop-team/niushop>（Star 约 1.47w，2026-12-27 查询；同组织另有 V5 约 2.6k、Java 多商户 B2B2C 约 64）
+- **技术栈**：ThinkPHP 8 + PHP 8 + MySQL 8 + Redis，前端 Vite + TypeScript + Vue3 + Element Plus + uni-app，Workman 处理消息队列与计划任务
+- **协议**：MIT，免费商用，保留版权声明即可
+- **功能**：多应用 + 多插件组合架构，内置权限管理、代码生成器、表单设计、云存储、短信、素材中心、微信公众号、支付、模板消息 API；支持一键云编译、云部署、一键小程序发布
+- **适合**：需要在同一套体系里组合商城、会员、上门服务等多业务形态的项目；偏好宽松协议、要做私有化交付的二开
+- **优点**：MIT 协议边界清晰，TP8 + Vue3 技术栈较新；插件化设计，二开尽量按插件扩展而不改核心；版本节奏稳定（截至 2026-12-27 共 557 次提交、18 个 tag，最新 v2.0.1）
+- **缺点**：GitHub 侧几乎没有社区沉淀（官方组织公开仓库合计 4 Star），问答与教程体量小于 CRMEB；Gitee 仓库未关闭 Issue 约 595 个，历史问题积压较多，选型前建议按自己的功能点先搜一遍 Issue
+- **二开提示**：插件目录在 `niucloud/addon`，优先按插件方式扩展；升级前先读 `UPGRADE.md` 与版本说明；官方主推一键云编译 / 云部署，私有化部署流程建议先在测试环境跑通
+
 ## 选型建议
 
 | 需求 | 推荐 |
@@ -151,6 +164,7 @@ projects/
 | 同城 / 本地生活、简单多商户 | **SparkShop** |
 | 维护老微擎项目 | **微擎**（不建议新项目） |
 | 老牌 TP 商城、预算有限 | **A3Mall** |
+| 需要插件化组合多应用、想要 MIT 宽松协议做私有化交付 | **Niushop V6** |
 
 ## 二开通用检查清单
 
